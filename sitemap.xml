@@ -286,6 +286,12 @@
       <lastmod>2026-11-07</lastmod>
    </url>
    <url>
+      <loc>https://mattia-furlan.github.io/mont/escursioni/corvat/</loc>
+      <changefreq>monthly</changefreq>
+      <priority>1</priority>
+      <lastmod>2026-12-03</lastmod>
+   </url>
+   <url>
       <loc>https://mattia-furlan.github.io/mont/escursioni/cozarel_bas/</loc>
       <changefreq>monthly</changefreq>
       <priority>1</priority>
@@ -914,6 +920,12 @@
       <changefreq>monthly</changefreq>
       <priority>1</priority>
       <lastmod>2026-11-07</lastmod>
+   </url>
+   <url>
+      <loc>https://mattia-furlan.github.io/mont/escursioni/punta_claut/</loc>
+      <changefreq>monthly</changefreq>
+      <priority>1</priority>
+      <lastmod>2026-12-11</lastmod>
    </url>
    <url>
       <loc>https://mattia-furlan.github.io/mont/escursioni/punta_grisis/</loc>
